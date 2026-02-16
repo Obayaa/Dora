@@ -6,6 +6,11 @@ I design systems that solve real problems — not just pretty interfaces.
 
 ---
 
+## Purpose
+I actually did this because i was challenged to by `Zerebel`
+
+---
+
 ## 🚀 What I Do
 - Full-stack web development (React, Tailwind, APIs)
 - AI-powered solutions (Resume parsing, GPT integrations)
